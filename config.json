@@ -1,0 +1,10 @@
+{
+    "brush_size": 10,
+    "color": "#60ffe5",
+    "hotkeys": {
+        "undo": "Ctrl+Z",
+        "redo": "Ctrl+Y",
+        "copy": "Ctrl+C",
+        "paste": "Ctrl+V"
+    }
+}
